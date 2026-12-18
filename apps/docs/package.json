@@ -61,7 +61,7 @@
         "@o2s/prettier-config": "*",
         "@o2s/typescript-config": "*",
         "@tailwindcss/postcss": "^4.3.5",
-        "@trivago/prettier-plugin-sort-imports": "^6.0.2",
+        "@trivago/prettier-plugin-sort-imports": "^6.1.2",
         "autoprefixer": "^10.6.2",
         "postcss": "^8.5.33",
         "prettier": "^3.10.1",
