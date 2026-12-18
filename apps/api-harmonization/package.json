@@ -104,7 +104,7 @@
         "@o2s/vitest-config": "*",
         "@swc/cli": "^0.8.1",
         "@swc/core": "^1.16.2",
-        "@trivago/prettier-plugin-sort-imports": "^6.0.2",
+        "@trivago/prettier-plugin-sort-imports": "^6.1.2",
         "@turbo/gen": "^2.11.13",
         "@types/compression": "^1.8.1",
         "@types/cookie-parser": "^1.4.10",
